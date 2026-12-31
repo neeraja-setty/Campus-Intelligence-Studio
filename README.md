@@ -5,7 +5,7 @@
 
 My experience supporting student inquiries and scheduling in Student Services at Avila University led me to think about how student support information could be easier to use. I later explored Merced College’s public reporting and developed this independent concept to make institutional data easier to understand without losing analytical rigor. The project was inspired by publicly documented institutional-effectiveness workflows at Merced College, including its public Student Population dashboard listing. I set the problem, selected the portfolio direction, and guided iterative product decisions, including the metric governance requirements and verification checks. I used AI-assisted coding for implementation and test scaffolding. This is an independent portfolio project, not commissioned by or affiliated with any college.
 
-**Demo:** The working prototype is maintained privately. A guided walkthrough is available on request. This repository contains the public portfolio case study, screenshots and verification summary.
+**Live interactive demo:** [Launch Campus Intelligence Studio](https://campus-intelligence-studio-demo.ablazeleaf.chatgpt.site) — public, no sign-in required. Explore the five student equity outcomes, SQL, planning, and referral workflows using 315 fictional aggregate records. The real-data prototype remains private; the Merced and peer-college findings and 8,252-record verification results below refer to that original case study.
 
 ![Overview: public Central Valley peer benchmarking](01-overview.jpg)
 
