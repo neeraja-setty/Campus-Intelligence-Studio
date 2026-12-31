@@ -120,4 +120,5 @@ Reproduce the source selection using the linked DataVista Student Equity Plan re
 - Use public and fictional data only. No production storage or processing of confidential student records.
 - Full accessibility audit, physical phone and native file-picker checks, and formal institutional privacy/security review remain deployment considerations.
 
-**Next step:** demonstrate the calculations, usability and limitations to institutional research professionals without claiming to replace their internal systems.
+**Live demonstration:** A guided walkthrough of the working prototype, analytical methodology, and validation results is available upon request.
+
